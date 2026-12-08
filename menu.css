@@ -1,0 +1,47 @@
+nav ul {
+    display: flex;
+    width: 100%;
+    max-width: 44rem;
+    gap: 2px;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0.75rem 0 1.25rem 2.5rem;
+    list-style: none;
+}
+
+nav li {
+    flex: 1;
+}
+
+nav a {
+    display: block;
+    padding: 1rem 0.5rem;
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+    color: yellow;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    text-decoration: underline;
+}
+
+aside ol {
+    list-style-type: upper-roman;
+}
+
+aside ul {
+    list-style-type: square;
+}
+
+@media (max-width: 48rem) {
+    nav ul {
+        margin-left: 0;
+    }
+}
